@@ -1,0 +1,16 @@
+<resources>
+    <string name="app_name">AboutMe</string>
+
+    <string name="desc_foto_perfil">Foto de perfil profesional de Marlenne</string>
+    <string name="nombre_perfil">Marlenne Fuentealba\nPerfil Profesional</string>
+    <string name="label_experiencia">EXPERIENCIA:</string>
+    <string name="valor_experiencia">1 Año</string>
+    <string name="label_motivacion">MOTIVACIÓN:</string>
+    <string name="valor_motivacion">Alta / Comprometida</string>
+    <string name="btn_ir_contacto">VER MI CONTACTO</string>
+
+    <string name="titulo_contacto">CONTACTO</string>
+    <string name="btn_linkedin">VER MI LINKEDIN</string>
+    <string name="btn_whatsapp">LLAMAR / WHATSAPP</string>
+    <string name="btn_email">ENVIAR CORREO</string>
+</resources>

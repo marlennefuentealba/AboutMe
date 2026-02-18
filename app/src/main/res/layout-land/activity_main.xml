@@ -1,0 +1,73 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="horizontal"
+    android:background="#FFFFFF">
+
+    <ImageView
+        android:id="@+id/imgPerfil"
+        android:layout_width="0dp"
+        android:layout_height="match_parent"
+        android:layout_weight="1"
+        android:scaleType="centerCrop"
+        android:contentDescription="@string/desc_foto_perfil"
+        android:src="@drawable/ic_launcher_background" />
+
+    <LinearLayout
+        android:layout_width="0dp"
+        android:layout_height="match_parent"
+        android:layout_weight="1.2"
+        android:orientation="vertical"
+        android:padding="20dp"
+        android:gravity="center_vertical">
+
+        <TextView
+            android:id="@+id/txtNombre"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="@string/nombre_perfil"
+            android:textColor="#3F51B5"
+            android:textSize="22sp"
+            android:textStyle="bold" />
+
+        <TableLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="15dp"
+            android:stretchColumns="1">
+
+            <TableRow android:padding="4dp">
+                <TextView
+                    android:text="@string/label_experiencia"
+                    android:textStyle="bold"
+                    android:textColor="#333333"/>
+                <TextView
+                    android:text="@string/valor_experiencia"
+                    android:gravity="end"
+                    android:textColor="#666666"/>
+            </TableRow>
+
+            <TableRow android:padding="4dp">
+                <TextView
+                    android:text="@string/label_motivacion"
+                    android:textStyle="bold"
+                    android:textColor="#333333"/>
+                <TextView
+                    android:text="@string/valor_motivacion"
+                    android:gravity="end"
+                    android:textColor="#666666"/>
+            </TableRow>
+        </TableLayout>
+
+        <Button
+            android:id="@+id/btnIrAContacto"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="20dp"
+            android:text="@string/btn_ir_contacto"
+            android:backgroundTint="#3F51B5"
+            android:textColor="#FFFFFF" />
+
+    </LinearLayout>
+</LinearLayout>
